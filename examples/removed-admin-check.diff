@@ -1,0 +1,9 @@
+diff --git a/users.js b/users.js
+index 1111111..2222222 100644
+--- a/users.js
++++ b/users.js
+@@ -20,4 +20,3 @@
+ function deleteUser(req) {
+-  checkIsAdmin(req);
+   db.users.delete(req.id);
+ }

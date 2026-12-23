@@ -7,7 +7,8 @@
     "node": ">=24"
   },
   "scripts": {
-    "number": "node src/cli.ts",
+    "number": "node src/cli.ts number",
+    "review": "node src/cli.ts review",
     "test": "vitest run",
     "typecheck": "tsc"
   },
@@ -15,5 +16,11 @@
     "@types/node": "^24.19.5",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@anthropic-ai/bedrock-sdk": "^1.4.2",
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@aws-sdk/client-bedrock-runtime": "^3.1196.0",
+    "zod": "^4.6.7"
   }
 }

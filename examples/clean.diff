@@ -1,0 +1,14 @@
+diff --git a/price.js b/price.js
+index 1111111..2222222 100644
+--- a/price.js
++++ b/price.js
+@@ -1,5 +1,8 @@
++const TAX_RATE = 0.18;
++
++// Adds sales tax to a price.
+ function withTax(price) {
+-  return price + price * 0.18;
++  return price + price * TAX_RATE;
+ }
+ 
+ module.exports = { withTax };
